@@ -21,7 +21,7 @@
 
 </div>
 
-> 作者：AI 酋长 Andy（[GitHub @AIPMAndy](https://github.com/AIPMAndy) · [X @AIPMAndy](https://x.com/AIPMAndy) · [metaver.vip](https://metaver.vip/)）
+> 作者：AI酋长Andy（[GitHub @AIPMAndy](https://github.com/AIPMAndy) · [X @AIPMAndy](https://x.com/AIPMAndy) · [metaver.vip](https://metaver.vip/)）
 
 ---
 
@@ -323,7 +323,7 @@ jobs:
 
 ## 作者
 
-**AI酋长 Andy**
+**AI酋长Andy**
 
 流量 AI 联合创始人、星觉 AI 创始人。长期关注：
 - AI Agent
@@ -384,7 +384,7 @@ GitHub: [@AIPMAndy](https://github.com/AIPMAndy)
 <!-- andy-author-card:start -->
 ## 作者 / About the author
 
-**AI 酋长 Andy（Andy Liu，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
+**AI酋长Andy（Andy Liu，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
 
 可以找我聊求职咨询、AI 增长和副业陪跑，服务范围和费用先沟通确认。
 
@@ -438,3 +438,7 @@ GitHub: [@AIPMAndy](https://github.com/AIPMAndy)
 这不只是一个扫描器，更像是给 AI Skill 生态补一层最基础的安全常识。
 
 </div>
+
+---
+
+微信：`AIPMAndy` · 公司官网：[www.a6no1.cn](https://www.a6no1.cn/) · 个人官网：[metaver.vip](https://metaver.vip/)
